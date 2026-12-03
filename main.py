@@ -22,6 +22,9 @@ ENTRY = (
     "minutes, and enough protein to survive a morning of lectures."
 )
 
+# Gate limit from competition.yaml: the entry must be 1..1000 characters.
+assert 1 <= len(ENTRY) <= 1000, "entry outside gate limits"
+
 OUTPUT_DIR = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
 
 
